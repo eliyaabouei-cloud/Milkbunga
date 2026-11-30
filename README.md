@@ -1,6 +1,6 @@
 <img width="1254" height="1254" alt="MilkbungaIcon" src="https://github.com/user-attachments/assets/c5d5e8f2-1c7f-4879-8efc-49788cd24a67" />
 
-<h1 align="center">WorkTweaks</h1>
+<h1 align="center">Milkbunga</h1>
 
 iOS 17.2+ Users: Please Be Careful After Using. If You See A Screen Showing "iPhone Partially Set Up", Click The Button That Says "Continue With Partial Setup", Otherwise Your Phone's Data Will Be Erased!
 
