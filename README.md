@@ -1,4 +1,7 @@
-<img width="1254" height="1254" alt="MilkbungaIcon" src="https://github.com/user-attachments/assets/c5d5e8f2-1c7f-4879-8efc-49788cd24a67" />
+<p align="center">
+  <img src="MilkbungaIcon.png" width="160" alt="Milkbunga icon">
+</p>
+
 
 <h1 align="center">Milkbunga</h1>
 
