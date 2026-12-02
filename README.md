@@ -79,7 +79,7 @@ Features
         Enable Supervision
         Set Supervision Organization Name
 Screenshots
-<img width="1794" height="890" alt="2982752D-05ED-4924-9502-4F1418638CC1_1_201_a" src="https://github.com/user-attachments/assets/6fd9297d-02ed-4b7f-abdb-4172331c6400" />
+<img width="1794" height="892" alt="Home" src="https://github.com/user-attachments/assets/2b47fae6-343b-4af4-82c3-e1011468252c" />
 <img width="1797" height="896" alt="Explore" src="https://github.com/user-attachments/assets/a64ae5af-5942-4733-8600-6ecb7740783b" />
 <img width="1789" height="897" alt="Custom Operations" src="https://github.com/user-attachments/assets/f15afec8-e3e9-4c28-82fc-f62cd1cf84cb" />
 <img width="1794" height="903" alt="Icon Theming" src="https://github.com/user-attachments/assets/b4268ae2-a4e2-4503-be56-6b5f27f3f3ed" />
